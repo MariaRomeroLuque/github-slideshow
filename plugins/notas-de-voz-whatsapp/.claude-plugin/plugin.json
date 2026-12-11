@@ -1,0 +1,9 @@
+{
+  "name": "notas-de-voz-whatsapp",
+  "version": "1.0.0",
+  "description": "Transcribe las notas de voz de WhatsApp Web y reparte lo que te dicen en su bandeja: evento en el calendario de Outlook, borrador de respuesta en WhatsApp (sin enviar), tarea en Tribu CFi o borrador de email.",
+  "author": {
+    "name": "María Romero"
+  },
+  "keywords": ["whatsapp", "audio", "transcripcion", "outlook", "calendario", "productividad"]
+}

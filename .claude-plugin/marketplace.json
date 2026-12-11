@@ -1,0 +1,13 @@
+{
+  "name": "plugins-maria",
+  "owner": {
+    "name": "María Romero"
+  },
+  "plugins": [
+    {
+      "name": "notas-de-voz-whatsapp",
+      "source": "./plugins/notas-de-voz-whatsapp",
+      "description": "Transcribe notas de voz de WhatsApp y reparte su contenido: calendario de Outlook, borrador de respuesta (sin enviar), tareas y emails."
+    }
+  ]
+}
